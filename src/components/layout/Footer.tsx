@@ -2,8 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   MapPin,
-  Clock,
-  Heart
+  Clock
 } from 'lucide-react';
 import {
   FacebookIcon,
